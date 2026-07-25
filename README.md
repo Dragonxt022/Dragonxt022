@@ -48,7 +48,7 @@
 
 ## 🏢 Projetos e atuação
 
-- 🍣 **Taiksu** — ecossistema de sistemas para gestão de pedidos, estoque e financeiro
+- 👨‍💻 cossistema de sistemas para gestão de pedidos, estoque e financeiro
 - ⚙️ Desenvolvimento de **APIs**, automações e integrações
 - 📊 Criação de **dashboards administrativos** e sistemas internos
 - 🧩 Construção de soluções escaláveis para operação e gestão
